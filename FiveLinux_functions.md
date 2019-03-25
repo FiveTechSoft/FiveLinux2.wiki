@@ -1,4 +1,5 @@
 **Functions C level:**
+
 | Categories  | Description |
 | ------------- | ------------- |
 | [Messages](Messages_functions)  | User interaction messages |
@@ -7,6 +8,7 @@
 | [Files](Files_functions)  | files management functions  |
 
 **Functions PRG level:**
+
 | Categories  | Description |
 | ------------- | ------------- |
 | [Messages](Messages_functions)  | User interaction messages |
