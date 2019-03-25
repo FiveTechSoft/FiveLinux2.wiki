@@ -4,7 +4,7 @@ chmod +x build.sh
 ./build.sh tutor01
 ```
 
-Once built, you can re run it doing:
+Once built, you can run it again doing:
 ```
 ./tutor01
 ```
