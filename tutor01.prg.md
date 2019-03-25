@@ -1,4 +1,4 @@
-```[xbase]
+```xbase
 #include "FiveLinux.ch"
 
 function Main()
@@ -6,4 +6,9 @@ function Main()
    MsgInfo( "Hello world!" )
    
 return nil
+```
+
+```
+cd fivelinux/samples
+./build.sh tutor01 
 ```
