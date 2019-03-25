@@ -1,6 +1,7 @@
 **OpenSuse Leap 42.1 x86_64**
 
 > sudo zypper install gcc
+
 > sudo zypper install git
 
 `sudo zypper install gcc
