@@ -7,7 +7,7 @@ function Main()
    
 return nil
 ```
-
+To build it:
 ```
 cd fivelinux/samples
 ./build.sh tutor01 
