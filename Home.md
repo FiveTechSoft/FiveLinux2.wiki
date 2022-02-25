@@ -1,5 +1,5 @@
   * [Introduction](Introduction)
-  * [Setup](Setup)
+  * Setup
     * [Required packages to install on Linux](Required_packages_to_install_on_Linux)
     * [Harbour for Linux](build_Harbour_for_Linux)
   * [Building FiveLinux]()
