@@ -1,6 +1,3 @@
-# FiveLinux.
-_The GUI library for Harbour/xHarbour on Linux._
-
 ### What is FiveLinux for Harbour?
 [**FiveLinux**](https://github.com/FiveTechSoft/fivelinux) for [**Harbour**](https://github.com/harbour) (FLH) is a set of commands, classes and functions, created with the
 aim of getting the most xbase development power from the Linux GUI
