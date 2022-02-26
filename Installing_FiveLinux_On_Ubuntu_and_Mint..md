@@ -1,1 +1,5 @@
-afdaf
+### < Under construction as of 26/02/2022 >
+
+* **Video explaining how to install FiveLinux on** [Ubuntu and Mint](https://drive.google.com/file/d/16Q3PI51ugQv-owrm6DmwJ8PUSyIQgAVH/view?usp=sharing).
+* **Detailed installation process**:
+  *  ~$ _sudo apt update_
