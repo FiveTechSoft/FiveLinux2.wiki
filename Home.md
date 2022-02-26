@@ -1,7 +1,7 @@
   * **Harbour programming language:**
     * [_Introduction._](Harbour.)
     * **Installation**.
-      * [_Installing Harbour on Linux Ubuntu 20.04 and Mint 20.02._](InstallingHarbourOnUbuntuMint.)
+      * [_On Linux Ubuntu 20.04 and Linux Mint 20.02._](InstallingHarbourOnUbuntuMint.)
   * **FiveLinux GUI for Harbour:**
     * [_Introduction._](FiveLinux.)
   * **Links to other websites:**
