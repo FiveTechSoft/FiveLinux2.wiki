@@ -3,3 +3,7 @@
 * **Video explaining how to install FiveLinux on** [Ubuntu and Mint](https://drive.google.com/file/d/16Q3PI51ugQv-owrm6DmwJ8PUSyIQgAVH/view?usp=sharing).
 * **Detailed installation process**:
   *  ~$ _sudo apt update_
+  *  ~$ _sudo apt install libgtk-3-dev_
+  *  ~$ _sudo apt install glade_
+  *  ~$ _sudo apt install libglade2-0_
+  *  ~$ _sudo apt install libglade2-dev_
