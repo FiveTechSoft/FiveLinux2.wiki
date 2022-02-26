@@ -7,3 +7,4 @@
   *  ~$ _sudo apt install glade_
   *  ~$ _sudo apt install libglade2-0_
   *  ~$ _sudo apt install libglade2-dev_
+* TO BE CONTINUED...
