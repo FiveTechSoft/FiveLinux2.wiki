@@ -31,9 +31,10 @@
      *    5.20 -> ~$ _sudo apt-get install unixodbc-dev_
      *    5.21 -> ~$ _sudo apt-get install libpq-dev_
      *    5.22 -> ~$ _sudo apt-get install libqt5-dev_
-     *    5.23 -> ~$ _sudo apt-get install libbz2-dev_
-     *    5.24 -> ~$ _sudo apt-get install zlib1g-dev_
-     *    5.25 -> ~$ _sudo apt-get install libpcre3-dev_
-     *    5.26 -> ~$ _sudo apt-get install libsqlite3-dev_
-     *    5.27 -> ~$ _sudo apt-get install libexpat1-dev_
+  *  6 -> **To override locally hosted sources**:
+     *    6.1 -> ~$ _sudo apt-get install libbz2-dev_
+     *    6.2 -> ~$ _sudo apt-get install zlib1g-dev_
+     *    6.3 -> ~$ _sudo apt-get install libpcre3-dev_
+     *    6.4 -> ~$ _sudo apt-get install libsqlite3-dev_
+     *    6.5 -> ~$ _sudo apt-get install libexpat1-dev_
   * TO BE CONTINUED...
