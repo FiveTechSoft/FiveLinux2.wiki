@@ -1,5 +1,6 @@
-  * Introduction:
-    * [Harbour.](Harbour.)
+  * Harbour programming language:
+    * [Introduction.](Harbour.)
+  * FiveLinux GUI for Harbour :
     * [FiveLinux.](FiveLinux.)
   * Links to other websites:
     * [FiveTech Software.](http://www.fivetechsoft.com)
