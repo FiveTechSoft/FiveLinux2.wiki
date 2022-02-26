@@ -3,6 +3,13 @@
 * **Video explaining how to install Harbour on** [Ubuntu and Mint](https://drive.google.com/file/d/11MqcY6BsM_IGJAA1wf9s3GnJeElcXKc_/view).
 * **Detailed installation process**:
   *  ~$ _sudo apt update_
+  *  ~$ _sudo apt install gcc_
+  *  ~$ _sudo apt install git_
+  *  ~$ _sudo apt install libgtk-3-dev_
+  *  ~$ _sudo apt install glade_
+  *  ~$ _sudo apt install libglade2-0_
+  *  ~$ _sudo apt install libglade2-dev_
+  *  ~$ _sudo apt install mc_
   *  ~$ _sudo apt install git_
   *  ~$ _git clone https://github.com/harbour/core.git harbour-core_
   *  **Base packages to build/package/test/use Harbour**:
