@@ -5,10 +5,6 @@
   *  ~$ _sudo apt update_
   *  ~$ _sudo apt install gcc_
   *  ~$ _sudo apt install git_
-  *  ~$ _sudo apt install libgtk-3-dev_
-  *  ~$ _sudo apt install glade_
-  *  ~$ _sudo apt install libglade2-0_
-  *  ~$ _sudo apt install libglade2-dev_
   *  ~$ _sudo apt install mc_
   *  ~$ _sudo apt install git_
   *  ~$ _git clone https://github.com/harbour/core.git harbour-core_
