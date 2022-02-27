@@ -57,6 +57,7 @@
                  * _export HB_INC_INSTALL=$HB_PATH/incl_ude_
                  * _export PATH=$HB_PATH/bin:$PATH_
   *  **Create the following symbolic links**:
+     *    ~$ _mv harbour-core harbour_
      *    ~$ _cd harbour/lib_
      *    ~/harbour/lib$ _ln -s libharbour.so.3.2.0 libharbour.so_
      *    ~/harbour/lib$ _ln -s libharbour.so.3.2.0 libharbour.so.3.2_
