@@ -40,4 +40,28 @@
      *    ~$ _sudo apt-get install libpcre3-dev_
      *    ~$ _sudo apt-get install libsqlite3-dev_
      *    ~$ _sudo apt-get install libexpat1-dev_
+  *  **Harbour paths**:
+     *    ~$ HB_INSTALL_PREFIX=/home/userName/harbour/tests/
+     *    ~$ export HB_INSTALL_PREFIX
+     *    ~$ PATH=$PATH:$HB_INSTALL_PREFIX/bin
+     *    ~$ export PATH
+     *    ~$ LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$HB_INSTALL_PREFIX/bin
+     *    ~$ export LD_LIBRARY_PATH
+       *  **Environment variables**:
+          *  ~$ gedit .bashrc
+             *  **Add the following lines to the hidden 'bashrc' file**:
+                 * export HB_PATH=/usr/src/harbour
+                 * export HB_ARCHITECTURE=linux
+                 * export HB_COMPILER=gcc
+                 * export HB_GT_LIB=gtcrs
+                 * export HB_MULTI_GT=yes
+                 * export HB_PREF=hb
+                 * export HB_BIN_INSTALL=$HB_PATH/bin
+                 * export HB_LIB_INSTALL=$HB_PATH/lib
+                 * export HB_INC_INSTALL=$HB_PATH/include
+                 * export PATH=$HB_PATH/bin:$PATH
+  *  **Create the following symbolic links**:
+     *    ~$ cd harbour/lib
+     *    ~/harbour/lib$ 
+
   * TO BE CONTINUED...
