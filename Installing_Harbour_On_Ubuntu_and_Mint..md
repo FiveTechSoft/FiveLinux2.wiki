@@ -41,27 +41,28 @@
      *    ~$ _sudo apt-get install libsqlite3-dev_
      *    ~$ _sudo apt-get install libexpat1-dev_
   *  **Harbour paths**:
-     *    ~$ HB_INSTALL_PREFIX=/home/userName/harbour/tests/
-     *    ~$ export HB_INSTALL_PREFIX
-     *    ~$ PATH=$PATH:$HB_INSTALL_PREFIX/bin
-     *    ~$ export PATH
-     *    ~$ LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$HB_INSTALL_PREFIX/bin
-     *    ~$ export LD_LIBRARY_PATH
+     *    ~$ _HB_INSTALL_PREFIX=/home/userName/harbour/tests/_
+     *    ~$ _export HB_INSTALL_PREFIX_
+     *    ~$ _PATH=$PATH:$HB_INSTALL_PREFIX/bin_
+     *    ~$ _export PATH_
+     *    ~$ _LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$HB_INSTALL_PREFIX/bin_
+     *    ~$ _export LD_LIBRARY_PATH_
        *  **Environment variables**:
-          *  ~$ gedit .bashrc
+          *  ~$ _gedit .bashrc_
              *  **Add the following lines to the hidden 'bashrc' file**:
-                 * export HB_PATH=/usr/src/harbour
-                 * export HB_ARCHITECTURE=linux
-                 * export HB_COMPILER=gcc
-                 * export HB_GT_LIB=gtcrs
-                 * export HB_MULTI_GT=yes
-                 * export HB_PREF=hb
-                 * export HB_BIN_INSTALL=$HB_PATH/bin
-                 * export HB_LIB_INSTALL=$HB_PATH/lib
-                 * export HB_INC_INSTALL=$HB_PATH/include
-                 * export PATH=$HB_PATH/bin:$PATH
+                 * _export HB_PATH=/usr/src/harbour_
+                 * _export HB_ARCHITECTURE=linux_
+                 * _export HB_COMPILER=gcc_
+                 * _export HB_GT_LIB=gtcrs_
+                 * _export HB_MULTI_GT=yes_
+                 * _export HB_PREF=hb_
+                 * _export HB_BIN_INSTALL=$HB_PATH/bin_
+                 * _export HB_LIB_INSTALL=$HB_PATH/lib_
+                 * _export HB_INC_INSTALL=$HB_PATH/incl_ude_
+                 * _export PATH=$HB_PATH/bin:$PATH_
   *  **Create the following symbolic links**:
-     *    ~$ cd harbour/lib
-     *    ~/harbour/lib$ 
+     *    ~$ _cd harbour/lib_
+     *    ~/harbour/lib$ _ln -s libharbour.so.3.2.0 libharbour.so_
+     *    ~/harbour/lib$ _ln -s libharbour.so.3.2.0 libharbour.so.3.2_
 
   * TO BE CONTINUED...
