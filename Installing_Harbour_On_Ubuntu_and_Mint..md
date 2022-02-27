@@ -2,6 +2,7 @@
 
 * **How to build. Detailed installation process**:
   *  ~$ _sudo apt update_
+  *  ~$ _sudo apt install gedit_
   *  ~$ _sudo apt install gcc_
   *  ~$ _sudo apt install git_
   *  ~$ _git clone https://github.com/harbour/core.git harbour-core_
@@ -12,7 +13,6 @@
      *    ~$ _sudo apt install libc6-dev_ 
      *    ~$ _sudo apt-get install libncurses-dev_
      *    ~$ _sudo apt-get install libslang2-dev_
-     *    ~$ _sudo apt-get install libslang1-dev_
      *    ~$ _sudo apt-get install libx11-dev_
      *    ~$ _sudo apt-get install libgpm-dev_
      *    ~$ _sudo apt-get install libgpmg1-dev_
@@ -21,17 +21,12 @@
      *    ~$ _sudo apt-get install libcups2-dev_
      *    ~$ _sudo apt-get install libcurl4-openssl-dev_
      *    ~$ _sudo apt-get install libcurl4-gnutls-dev_
-     *    ~$ _sudo apt-get install firebird2.1-dev_
-     *    ~$ _sudo apt-get install libfirebird2.0-dev_
+     *    ~$ _sudo apt-get install firebird-dev_
      *    ~$ _sudo apt-get install libfreeimage-dev_
-     *    ~$ _sudo apt-get install libgd2-xpm-dev_
-     *    ~$ _sudo apt-get install libgd-xpm-dev_
      *    ~$ _sudo apt-get install libgs-dev_
      *    ~$ _sudo apt-get install libmagic-dev_
-     *    ~$ _sudo apt-get install libmysqlclient15-dev_
      *    ~$ _sudo apt-get install unixodbc-dev_
      *    ~$ _sudo apt-get install libpq-dev_
-     *    ~$ _sudo apt-get install libqt5-dev_
   *  **To override locally hosted sources**:
      *    ~$ _sudo apt update_ 
      *    ~$ _sudo apt-get install libbz2-dev_
@@ -57,7 +52,7 @@
                  * _export HB_PREF=hb_
                  * _export HB_BIN_INSTALL=$HB_PATH/bin_
                  * _export HB_LIB_INSTALL=$HB_PATH/lib_
-                 * _export HB_INC_INSTALL=$HB_PATH/incl_ude_
+                 * _export HB_INC_INSTALL=$HB_PATH/include_
                  * _export PATH=$HB_PATH/bin:$PATH_
   *  **Create the following symbolic links**:
      *    ~$ _mv harbour-core harbour_
@@ -68,6 +63,7 @@
      *    ~/harbour/lib$ _cd .._
      *    ~$ _sudo apt update_ 
      *    ~/harbour$ _sudo make install_
+     *    ~/harbour$ _sudo reboot_
      *    ~/harbour$ _harbour -build_
 
 ![image](https://user-images.githubusercontent.com/91391996/155883772-a89010d3-2100-44d1-94b6-20e309912931.png)
