@@ -11,20 +11,20 @@
   *  **Packages to compile certain contribs and optional Harbour features**:
      *    ~$ _sudo apt install libc6-dev_ 
      *    ~$ _sudo apt-get install libncurses-dev_
-     *    ~$ _sudo apt-get install libslang2-dev OR_
+     *    ~$ _sudo apt-get install libslang2-dev_
      *    ~$ _sudo apt-get install libslang1-dev_
      *    ~$ _sudo apt-get install libx11-dev_
-     *    ~$ _sudo apt-get install libgpm-dev OR_
+     *    ~$ _sudo apt-get install libgpm-dev_
      *    ~$ _sudo apt-get install libgpmg1-dev_
      *    ~$ _sudo apt-get install liballegro4.2-dev_
      *    ~$ _sudo apt-get install libcairo2-dev_
      *    ~$ _sudo apt-get install libcups2-dev_
-     *    ~$ _sudo apt-get install libcurl4-openssl-dev OR_
+     *    ~$ _sudo apt-get install libcurl4-openssl-dev_
      *    ~$ _sudo apt-get install libcurl4-gnutls-dev_
-     *    ~$ _sudo apt-get install firebird2.1-dev OR_
+     *    ~$ _sudo apt-get install firebird2.1-dev_
      *    ~$ _sudo apt-get install libfirebird2.0-dev_
      *    ~$ _sudo apt-get install libfreeimage-dev_
-     *    ~$ _sudo apt-get install libgd2-xpm-dev OR_
+     *    ~$ _sudo apt-get install libgd2-xpm-dev_
      *    ~$ _sudo apt-get install libgd-xpm-dev_
      *    ~$ _sudo apt-get install libgs-dev_
      *    ~$ _sudo apt-get install libmagic-dev_
