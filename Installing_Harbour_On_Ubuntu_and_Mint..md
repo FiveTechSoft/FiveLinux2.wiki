@@ -6,9 +6,11 @@
   *  ~$ _sudo apt install git_
   *  ~$ _git clone https://github.com/harbour/core.git harbour-core_
   *  **Base packages to build/package/test/use Harbour**:
-     *    ~$ _sudo apt install libc6-deb_ 
+     *    ~$ _sudo apt update_ 
      *    ~$ _sudo apt-get install bash git gcc binutils fakeroot debhelper valgrind upx uncrustify_
   *  **Packages to compile certain contribs and optional Harbour features**:
+     *    ~$ _sudo apt update_ 
+     *    ~$ _sudo apt install libc6-deb_ 
      *    ~$ _sudo apt-get install libncurses-dev_
      *    ~$ _sudo apt-get install libslang2-dev OR_
      *    ~$ _sudo apt-get install libslang1-dev_
@@ -32,6 +34,7 @@
      *    ~$ _sudo apt-get install libpq-dev_
      *    ~$ _sudo apt-get install libqt5-dev_
   *  **To override locally hosted sources**:
+     *    ~$ _sudo apt update_ 
      *    ~$ _sudo apt-get install libbz2-dev_
      *    ~$ _sudo apt-get install zlib1g-dev_
      *    ~$ _sudo apt-get install libpcre3-dev_
@@ -64,6 +67,7 @@
      *    ~/harbour/lib$ _ln -s libharbour.so.3.2.0 libharbour.so.3.2_
   *  **Do the following**:
      *    ~/harbour/lib$ _cd .._
+     *    ~$ _sudo apt update_ 
      *    ~/harbour$ _sudo make install_
      *    ~/harbour$ _harbour -build_
 
