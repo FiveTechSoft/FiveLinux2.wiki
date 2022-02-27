@@ -64,5 +64,9 @@
      *    ~$ _cd harbour/lib_
      *    ~/harbour/lib$ _ln -s libharbour.so.3.2.0 libharbour.so_
      *    ~/harbour/lib$ _ln -s libharbour.so.3.2.0 libharbour.so.3.2_
+  *  **Do the following**:
+     *    ~/harbour/lib$ _cd .._
+     *    ~/harbour$ _sudo make install_
+     *    ~/harbour$ _harbour -build_
 
-  * TO BE CONTINUED...
+![image](https://user-images.githubusercontent.com/91391996/155883772-a89010d3-2100-44d1-94b6-20e309912931.png)
