@@ -9,7 +9,6 @@
      *    ~$ _sudo apt update_ 
      *    ~$ _sudo apt-get install bash git gcc binutils fakeroot debhelper valgrind upx uncrustify_
   *  **Packages to compile certain contribs and optional Harbour features**:
-     *    ~$ _sudo apt update_ 
      *    ~$ _sudo apt install libc6-deb_ 
      *    ~$ _sudo apt-get install libncurses-dev_
      *    ~$ _sudo apt-get install libslang2-dev OR_
