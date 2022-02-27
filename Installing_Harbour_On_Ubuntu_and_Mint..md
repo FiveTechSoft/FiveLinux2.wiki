@@ -3,8 +3,6 @@
   *  ~$ _sudo apt update_
   *  ~$ _sudo apt install gcc_
   *  ~$ _sudo apt install git_
-  *  ~$ _sudo apt install mc_
-  *  ~$ _sudo apt install git_
   *  ~$ _git clone https://github.com/harbour/core.git harbour-core_
   *  **Base packages to build/package/test/use Harbour**:
      *    ~$ _sudo apt install libc6-deb_ 
