@@ -8,6 +8,12 @@
     * [_Introduction._](FiveLinux.)
     * **Installation**.
       * [_On Linux Ubuntu 20.04 and Linux Mint 20.02._](Installing_FiveLinux_On_Ubuntu_and_Mint.)
+  * **Some code editors also for the Harbour language:**
+    * [_Visual Studio Code._](https://code.visualstudio.com/)
+      * [_Antonino Perricone's extension._](https://marketplace.visualstudio.com/items?itemName=aperricone.harbour)
+    * [_Kate editor._](https://kate-editor.org/es/)
+    * [_Sublime text (It also contains free of charge)._](https://www.sublimetext.com/)
+      * [_Plugin for Harbour language, created by Asistex._](https://github.com/asistex/Sublime-Text-harbour-Package)
   * **Author of the FiveLinux library:**
     * [_FiveTech Software._](http://www.fivetechsoft.com)
       * [_Please donate._](Please_donate)
