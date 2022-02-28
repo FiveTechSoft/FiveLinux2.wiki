@@ -4,6 +4,7 @@
   * With '.deb' installer from [here.](https://drive.google.com/file/d/1iXusQLHQ-tPq72DkpN-ToBvbPC5JfMyn/view?usp=sharing)
   * With 'make install' by running the following:
     *  ~$ _sudo apt update_
+    * *  ~$ _sudo apt upgrade_
     *  ~$ _sudo apt install gedit_
     *  ~$ _sudo apt install gcc_
     *  ~$ _sudo apt install git_
