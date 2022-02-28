@@ -64,7 +64,7 @@
        *    ~/harbour/lib$ _ln -s libharbour.so.3.2.0 libharbour.so.3.2_
     *  **Do the following**:
        *    ~/harbour/lib$ _cd .._
-       *    ~$ _sudo apt update_ 
+       *    ~/harbour$ _sudo apt update_ 
        *    ~/harbour$ _sudo make install_
        *    ~/harbour$ _sudo reboot_
        *    ~/harbour$ _harbour -build_
