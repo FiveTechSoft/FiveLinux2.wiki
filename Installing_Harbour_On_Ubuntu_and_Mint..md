@@ -1,6 +1,6 @@
 * **Video explaining how to install Harbour on** [Ubuntu and Mint](https://drive.google.com/file/d/11MqcY6BsM_IGJAA1wf9s3GnJeElcXKc_/view).
 
-* **How to build. Detailed installation process**:
+* **How to build or download the Harbour '.deb' installer from [here](https://drive.google.com/file/d/1iXusQLHQ-tPq72DkpN-ToBvbPC5JfMyn/view?usp=sharing)**:
   *  ~$ _sudo apt update_
   *  ~$ _sudo apt install gedit_
   *  ~$ _sudo apt install gcc_
