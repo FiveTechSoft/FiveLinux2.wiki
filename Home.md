@@ -13,7 +13,7 @@
       * [_Antonino Perricone's extension._](https://marketplace.visualstudio.com/items?itemName=aperricone.harbour)
     * [_Kate editor._](https://kate-editor.org/es/)
     * [_Sublime text (It also contains free of charge)._](https://www.sublimetext.com/)
-      * [_Plugin for Harbour language, created by Asistex._](https://github.com/asistex/Sublime-Text-harbour-Package)
+      * [_Package for Harbour language, created by Asistex._](https://github.com/asistex/Sublime-Text-harbour-Package)
   * **Author of the FiveLinux library:**
     * [_FiveTech Software._](http://www.fivetechsoft.com)
       * [_Please donate._](Please_donate)
