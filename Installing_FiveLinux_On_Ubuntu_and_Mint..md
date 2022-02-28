@@ -11,4 +11,11 @@
   *  ~$ _sudo apt install libglade2-dev_
   *  ~$  _git clone https://github.com/FiveTechSoft/fivelinux.git_
   *  ~$ _Download and Install existing packages in [FiveLinuxLibrariesDEB.zip](https://drive.google.com/file/d/1lHgUEVn-9ZpG6ezF1pAahEJC-4r-W3pJ/view?usp=sharing)_
-* TO BE CONTINUED...
+  *  ~$ _sudo apt update_
+  *  ~$ _cd fivelinux_
+  *  ~/fivelinux$ _make_
+  *  ~$ _sudo apt update_
+  *  ~/fivelinux$ _cd samples_
+  *  ~/fivelinux/samples$ _./build.sh tutor01_
+
+![image](https://user-images.githubusercontent.com/91391996/156025327-30d7c648-0bbc-42aa-9e03-138e68125846.png)
