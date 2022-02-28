@@ -10,6 +10,7 @@
       * [_On Linux Ubuntu 20.04 and Linux Mint 20.02._](Installing_FiveLinux_On_Ubuntu_and_Mint.)
     * **Documentation**.
       * [_Guidelines for Harbour users._](Guidelines_for_Harbour_users.)
+      * [_FiveLinux architecture._](FiveLinux_architecture.)
   * **Some code editors also for the Harbour language:**
     * [_Visual Studio Code._](https://code.visualstudio.com/)
       * [_Antonino Perricone's extension._](https://marketplace.visualstudio.com/items?itemName=aperricone.harbour)
