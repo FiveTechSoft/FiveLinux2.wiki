@@ -67,6 +67,6 @@
        *    ~/harbour$ _sudo apt update_ 
        *    ~/harbour$ _sudo make install_
        *    ~/harbour$ _sudo reboot_
-       *    ~/harbour$ _harbour -build_
+       *    ~$ _harbour -build_
 
 ![image](https://user-images.githubusercontent.com/91391996/155883772-a89010d3-2100-44d1-94b6-20e309912931.png)
