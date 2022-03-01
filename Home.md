@@ -2,13 +2,13 @@
 
   * **Harbour programming language:**
     * [_Introduction._](Harbour.)
-    * **Installation**.
+    * **Installation**:
       * [_On Linux Ubuntu 20.04 and Linux Mint 20.02._](Installing_Harbour_On_Ubuntu_and_Mint.)
   * **FiveLinux GUI for Harbour:**
     * [_Introduction._](FiveLinux.)
-    * **Installation**.
+    * **Installation**:
       * [_On Linux Ubuntu 20.04 and Linux Mint 20.02._](Installing_FiveLinux_On_Ubuntu_and_Mint.)
-    * **Documentation**.
+    * **Documentation**:
       * [_Guidelines for Harbour users._](Guidelines_for_Harbour_users.)
       * [_FiveLinux architecture._](FiveLinux_architecture.)
       * [_TO BE CONTINUED..._](TO_BE_CONTINUED...)  
