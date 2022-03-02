@@ -3,12 +3,13 @@
   *  ~$ _sudo apt update_
   *  ~$ _sudo apt upgrade_
   *  ~$ _sudo apt update_
+  *  ~$ _sudo apt install libgtk2.0-dev_
   *  ~$ _sudo apt install libgtk-3-dev_
   *  ~$ _sudo apt install glade_
   *  ~$ _sudo apt install libglade2-0_
   *  ~$ _sudo apt install libglade2-dev_
   *  ~$  _git clone https://github.com/FiveTechSoft/fivelinux.git_
-  *  ~$ **Download and install existing packages in [FiveLinuxLibrariesDEB.zip](https://github.com/FiveTechSoft/fivelinux/raw/master/packages/FiveLinuxLibrariesDEB.zip)**
+  *  ~$ **Download and install existing packages in [FiveLinuxLibrariesDEB.zip] https://github.com/FiveTechSoft/fivelinux/raw/master/packages/FiveLinuxLibrariesDEB.zip)**
   *  ~$ _sudo apt update_
   *  ~$ _cd fivelinux_
   *  ~/fivelinux$ _make_
