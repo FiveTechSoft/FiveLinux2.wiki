@@ -1,7 +1,7 @@
 * **Video explaining how to install Harbour on** [Ubuntu and Mint](https://drive.google.com/file/d/11MqcY6BsM_IGJAA1wf9s3GnJeElcXKc_/view).
 
 * **Choose how to build Harbour**:
-  * With '.deb' installer from [here.]packages/22-01-2022_harbour_3.2.0-1_amd64.deb)
+  * With '.deb' installer from [here.](packages/)(https://github.com/FiveTechSoft/fivelinux/raw/master/packages/22-01-2022_harbour_3.2.0-1_amd64.deb)
   * With 'make install' by running the following:
     *  ~$ _sudo apt update_
     *  ~$ _sudo apt upgrade_
