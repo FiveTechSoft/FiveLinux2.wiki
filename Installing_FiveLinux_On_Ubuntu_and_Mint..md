@@ -9,7 +9,7 @@
   *  ~$ _sudo apt install libglade2-0_
   *  ~$ _sudo apt install libglade2-dev_
   *  ~$  _git clone https://github.com/FiveTechSoft/fivelinux.git_
-  *  ~$ **Download and install existing packages in [FiveLinuxLibrariesDEB.zip](https://github.com/FiveTechSoft/fivelinux/raw/master/packages/FiveLinuxLibrariesDEB.zip)**
+  *  ~$ **Download and install in the numerical order set out in each '.deb' file within the zip file [FiveLinuxLibrariesDEB.zip](https://github.com/FiveTechSoft/fivelinux/raw/master/packages/FiveLinuxLibrariesDEB.zip)**
   *  ~$ _sudo apt update_
   *  ~$ _cd fivelinux_
   *  ~/fivelinux$ _make_
