@@ -17,4 +17,4 @@
   *  ~/fivelinux$ _cd samples_
   *  ~/fivelinux/samples$ _./build.sh tutor01_
   * ![image](https://user-images.githubusercontent.com/91391996/156025327-30d7c648-0bbc-42aa-9e03-138e68125846.png)
-* Whenever you want to review the examples, regarding which the file 'test.glade' is included, you should take into consideration that it was created with Glade version 3.8. From [here](https://drive.google.com/file/d/14ZICCyyDAB7jWWjCuRsUbfw8UPk9XZwV/view?usp=sharing), you can download the installation order of the above mentioned system.
+* Whenever you want to review the examples, regarding which the file 'test.glade' is included, you should take into consideration that it was created with Glade version 3.8. From [here](https://github.com/FiveTechSoft/fivelinux/raw/master/packages/Glade3.8.zip), you can download the installation order of the above mentioned system.
