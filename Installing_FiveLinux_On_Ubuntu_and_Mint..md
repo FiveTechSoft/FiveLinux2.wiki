@@ -1,4 +1,4 @@
-* **Video explaining how to install FiveLinux if the Harbour language has been installed by compiling it.** [(on Ubuntu and Mint)](https://drive.google.com/file/d/16Q3PI51ugQv-owrm6DmwJ8PUSyIQgAVH/view?usp=sharing).
+* **Video explaining how to [install FiveLinux](https://drive.google.com/file/d/16Q3PI51ugQv-owrm6DmwJ8PUSyIQgAVH/view?usp=sharing) if the Harbour language has been installed by compiling it.**
 * **Detailed installation process**:
   *  ~$ _sudo apt update_
   *  ~$ _sudo apt upgrade_
