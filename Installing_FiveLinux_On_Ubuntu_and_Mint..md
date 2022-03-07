@@ -1,4 +1,4 @@
-* **Video explaining how to install FiveLinux on** [Ubuntu and Mint](https://drive.google.com/file/d/16Q3PI51ugQv-owrm6DmwJ8PUSyIQgAVH/view?usp=sharing).
+* **Video explaining how to install FiveLinux if the Harbour language has been installed by compiling it.** [(on Ubuntu and Mint)](https://drive.google.com/file/d/16Q3PI51ugQv-owrm6DmwJ8PUSyIQgAVH/view?usp=sharing).
 * **Detailed installation process**:
   *  ~$ _sudo apt update_
   *  ~$ _sudo apt upgrade_
@@ -12,8 +12,11 @@
   *  ~$ **Download and install in the order set out in each '.deb' file within the zip file [FiveLinuxLibrariesDEB](https://github.com/FiveTechSoft/fivelinux/raw/master/packages/FiveLinuxLibrariesDEB.zip)**
   *  ~$ _sudo apt update_
   *  ~$ _cd fivelinux_
-  *  ~/fivelinux$ _make_
-  *  ~$ _sudo apt update_
-  *  ~/fivelinux$ _cd samples_
-  *  ~/fivelinux/samples$ _./build.sh tutor01_
-  * ![image](https://user-images.githubusercontent.com/91391996/156025327-30d7c648-0bbc-42aa-9e03-138e68125846.png)
+  *  **Option 1: if the Harbour language has been installed by compiling it:**
+     * ~/fivelinux$ _make_
+     *  ~$ _sudo apt update_
+     *  ~/fivelinux$ _cd samples_
+     *  ~/fivelinux/samples$ _./build.sh tutor01_
+     * ![image](https://user-images.githubusercontent.com/91391996/156025327-30d7c648-0bbc-42aa-9e03-138e68125846.png)
+  *  **Option 2: if the Harbour language was installed via '.deb' file:**
+     * (Under construction. NOT YET USED!).
