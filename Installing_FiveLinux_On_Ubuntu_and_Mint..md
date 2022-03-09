@@ -19,7 +19,7 @@
        * ~/fivelinux/samples$ _./build.sh tutor01_
        * ![image](https://user-images.githubusercontent.com/91391996/156025327-30d7c648-0bbc-42aa-9e03-138e68125846.png)
   *  **Option 2: if the Harbour language was installed via '.deb' file:**
-       * (The next under construction. NOT YET USED!).
+       * (The following is still under construction. NOT YET USED!).
          * ~$ _cd fivelinux_
          * ~/fivelinux$ _mv Makefile MakefileSOURCE_
          * ~/fivelinux$ _mv MakefileDEB Makefile_
