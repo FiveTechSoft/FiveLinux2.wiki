@@ -12,10 +12,10 @@
    *  ~$ **Download and install in the order set out in each '.deb' file within the zip file [FiveLinuxLibrariesDEB](https://github.com/FiveTechSoft/fivelinux/raw/master/packages/FiveLinuxLibrariesDEB.zip)**
    *  ~$ _sudo apt update_
    *  ~$ _cd fivelinux_
-   * ~/fivelinux$ _make_
-   *  ~$ _sudo apt update_
-   *  ~/fivelinux$ _cd samples_
    *  **Option 1: if the Harbour language has been installed by compiling it:**
+       * ~/fivelinux$ _make_
+       *  ~$ _sudo apt update_
+       *  ~/fivelinux$ _cd samples_
        *  ~/fivelinux/samples$ _./build.sh tutor01_
        * ![image](https://user-images.githubusercontent.com/91391996/156025327-30d7c648-0bbc-42aa-9e03-138e68125846.png)
   *  **Option 2: if the Harbour language was installed via '.deb' file:**
