@@ -25,6 +25,7 @@
          * ~/fivelinux$ _mv MakefileDEB Makefile_
          * ~/fivelinux$ _make_
          * ~/fivelinux$ _sudo apt install gpm_
+         * ~/fivelinux$ _sudo cp /usr/lib/gpm/* /usr/lib/harbour/_
          * ~/fivelinux$ _sudo apt update_
          * ~/fivelinux$ _cd samples_
          * ~/fivelinux/samples$ _mv build.sh buildSOURCE.sh_
