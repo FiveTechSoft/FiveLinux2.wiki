@@ -1,7 +1,7 @@
 * **Video explaining how to [install the Harbour language](https://drive.google.com/file/d/1gtIpraZTgXi58BeIbRRWDlC6pvsyWSKs/view?usp=sharing) using 'make install'.**
 
 * **Choose how to build Harbour**:
-  * With '.deb' installer from [here.](https://github.com/FiveTechSoft/fivelinux/raw/master/packages/22-01-2022_harbour_3.2.0-1_amd64.deb)
+  * With '.deb' installer from [here.](https://github.com/FiveTechSoft/fivelinux/raw/master/packages/harbour_20220309-1_amd64.deb)
   * With 'make install' by running the following:
     *  ~$ _sudo apt update_
     *  ~$ _sudo apt upgrade_
