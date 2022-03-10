@@ -9,7 +9,7 @@
    *  ~$ _sudo apt install libglade2-0_
    *  ~$ _sudo apt install libglade2-dev_
    *  ~$  _git clone https://github.com/FiveTechSoft/fivelinux.git_
-   *  ~$ **Download and install in the order set out in each '.deb' file within the zip file [FiveLinuxLibrariesDEB](https://github.com/FiveTechSoft/fivelinux/raw/master/packages/harbour_20220309-1_amd64.deb)**
+   *  ~$ **Download and install in the order set out in each '.deb' file within the zip file [FiveLinuxLibrariesDEB](https://github.com/FiveTechSoft/fivelinux/raw/master/packages/FiveLinuxLibrariesDEB.zip)**
    *  ~$ _sudo apt update_
    *  **Option 1: if the Harbour language has been installed by compiling it:**
        * ~$ _cd fivelinux_
