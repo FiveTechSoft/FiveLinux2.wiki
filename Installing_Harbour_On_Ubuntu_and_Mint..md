@@ -1,11 +1,26 @@
 * **Video explaining how to [install the Harbour language](https://drive.google.com/file/d/1gtIpraZTgXi58BeIbRRWDlC6pvsyWSKs/view?usp=sharing) using 'make install'.**
 
+*  **Environment variables**:
+    *  ~$ _gedit .bashrc_
+      * **Add the following lines to the hidden 'bashrc' file**:
+        * _export HB_PATH=/usr/src/harbour_
+        * _export HB_ARCHITECTURE=linux_
+        * _export HB_COMPILER=gcc_
+        * _export HB_GT_LIB=gtcrs_
+        * _export HB_MULTI_GT=yes_
+        * _export HB_PREF=hb_
+        * _export HB_BIN_INSTALL=$HB_PATH/bin_
+        * _export HB_LIB_INSTALL=$HB_PATH/lib_
+        * _export HB_INC_INSTALL=$HB_PATH/include_
+        * _export PATH=$HB_PATH/bin:$PATH_
 * **Choose how to build Harbour**:
   * With '.deb' installer from [here.](https://github.com/FiveTechSoft/fivelinux/raw/master/packages/harbour_20220309-1_amd64.deb)
   * With 'make install' by running the following:
+    * _If you wish, you can save yourself the whole manual  process below by downloading and running the this batch file. The installation will be done automatically until the operating system is restarted._
     *  ~$ _sudo apt update_
     *  ~$ _sudo apt upgrade_
     *  ~$ _sudo apt install gedit_
+    *  ~$ _sudo apt install gpm_
     *  ~$ _sudo apt install gcc_
     *  ~$ _sudo apt install git_
     *  ~$ _git clone https://github.com/harbour/core.git harbour-core_
@@ -44,19 +59,6 @@
        *    ~$ _export PATH_
        *    ~$ _LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$HB_INSTALL_PREFIX/bin_
        *    ~$ _export LD_LIBRARY_PATH_
-         *  **Environment variables**:
-            *  ~$ _gedit .bashrc_
-               *  **Add the following lines to the hidden 'bashrc' file**:
-                   * _export HB_PATH=/usr/src/harbour_
-                   * _export HB_ARCHITECTURE=linux_
-                   * _export HB_COMPILER=gcc_
-                   * _export HB_GT_LIB=gtcrs_
-                   * _export HB_MULTI_GT=yes_
-                   * _export HB_PREF=hb_
-                   * _export HB_BIN_INSTALL=$HB_PATH/bin_
-                   * _export HB_LIB_INSTALL=$HB_PATH/lib_
-                   * _export HB_INC_INSTALL=$HB_PATH/include_
-                   * _export PATH=$HB_PATH/bin:$PATH_
     *  **Create the following symbolic links**:
        *    ~$ _mv harbour-core harbour_
        *    ~$ _cd harbour/lib_
