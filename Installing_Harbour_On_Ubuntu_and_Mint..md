@@ -60,6 +60,8 @@
          *    ~$ _export PATH_
          *    ~$ _LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$HB_INSTALL_PREFIX/bin_
          *    ~$ _export LD_LIBRARY_PATH_
+         *    ~$ _HB_WITH_GPM=/usr/lib_
+         *    ~$ _export HB_WITH_GPM_
       *  **Create the following symbolic links**:
          *    ~$ _mv harbour-core harbour_
          *    ~$ _cd harbour/lib_
