@@ -24,7 +24,7 @@
          * ~/fivelinux$ _mv Makefile MakefileSOURCE_
          * ~/fivelinux$ _mv MakefileDEB Makefile_
          * ~/fivelinux$ _make_
-         * ~/fivelinux$ _sudo apt install gpm_
+       
 
          * ~/fivelinux$ _sudo apt update_
          * ~/fivelinux$ _cd samples_
