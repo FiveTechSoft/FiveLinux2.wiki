@@ -1,8 +1,9 @@
 * **Video explaining how to [install the Harbour language](https://drive.google.com/file/d/1gtIpraZTgXi58BeIbRRWDlC6pvsyWSKs/view?usp=sharing) using 'make install'.**
 
 *  **Environment variables**:
+    *  ~$ _sudo apt install gedit -y_
     *  ~$ _gedit .bashrc_
-      * **Add the following lines to the hidden 'bashrc' file**:
+      * **Add the following lines to the end of the file**:
         * _export HB_PATH=/usr/src/harbour_
         * _export HB_ARCHITECTURE=linux_
         * _export HB_COMPILER=gcc_
@@ -19,7 +20,6 @@
     * _If you wish, you can save yourself the whole manual  process below by downloading and running the [this batch file](https://github.com/FiveTechSoft/fivelinux/raw/master/packages/InstallationOfHarbourUsingBatchArchiving.sh). The installation will be done automatically until the operating system is restarted._
     *  ~$ _sudo apt update_
     *  ~$ _sudo apt upgrade_
-    *  ~$ _sudo apt install gedit_
     *  ~$ _sudo apt install gpm_
     *  ~$ _sudo apt install gcc_
     *  ~$ _sudo apt install git_
