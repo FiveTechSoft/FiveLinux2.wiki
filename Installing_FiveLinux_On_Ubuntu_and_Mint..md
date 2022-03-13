@@ -13,7 +13,6 @@
    *  ~$ _sudo apt update_
    *  **Option 1: if the Harbour language has been installed by compiling it:**
        * ~$ _cd fivelinux_
-       * ~/fivelinux$ _sudo apt update_
        * ~/fivelinux$ _make_
        * ~/fivelinux$ _sudo apt update_
        * ~/fivelinux$ _cd samples_
