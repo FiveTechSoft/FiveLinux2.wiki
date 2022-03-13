@@ -2,5 +2,5 @@
 * **Detailed installation process**:
    *  ~$ Download and run the following [scriptA](https://github.com/FiveTechSoft/fivelinux/raw/master/packages/Install_1-FiveLinux.sh).
    *  ~$ Download and install in the order set out in each '.deb' file within the zip file [FiveLinuxLibrariesDEB](https://github.com/FiveTechSoft/fivelinux/raw/master/packages/FiveLinuxLibrariesDEB.zip)
-   *  ~$ Download and run the following [scriptB](https://github.com/FiveTechSoft/fivelinux/raw/master/packages/Install_2-FiveLinux.sh).
+   *  ~$ Download and run the following [scriptB](https://github.com/FiveTechSoft/fivelinux/raw/master/packages/Install_3-FiveLinux.sh).
    *  ![image](https://user-images.githubusercontent.com/91391996/156025327-30d7c648-0bbc-42aa-9e03-138e68125846.png)
