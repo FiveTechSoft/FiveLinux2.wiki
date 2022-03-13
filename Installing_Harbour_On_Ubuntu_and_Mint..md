@@ -14,6 +14,7 @@
         * _export HB_LIB_INSTALL=$HB_PATH/lib_
         * _export HB_INC_INSTALL=$HB_PATH/include_
         * _export PATH=$HB_PATH/bin:$PATH_
+    * ~$ source .bashrc
     * ~$ sudo mkdir /usr/local/share/doc
     * ~$ sudo mkdir /usr/local/share/doc/harbour
 * **Choose how to build Harbour**:
