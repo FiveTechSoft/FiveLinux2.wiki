@@ -14,10 +14,10 @@
         * _export HB_LIB_INSTALL=$HB_PATH/lib_
         * _export HB_INC_INSTALL=$HB_PATH/include_
         * _export PATH=$HB_PATH/bin:$PATH_
-* **Choose how to build Harbour**:
-  * With '.deb' installer:
     * ~$ sudo mkdir /usr/local/share/doc
     * ~$ sudo mkdir /usr/local/share/doc/harbour
+* **Choose how to build Harbour**:
+  * With '.deb' installer:
     * Download binary file from [here](https://github.com/FiveTechSoft/fivelinux/raw/master/packages/harbour_20220309-1_amd64.deb)  and run it.
   * With 'make install' by running the following:
     * _If you wish, you can save yourself the whole manual  process below by downloading and running [this batch file](https://github.com/FiveTechSoft/fivelinux/raw/master/packages/InstallationOfHarbourUsingBatchArchiving.sh). The installation will be done automatically until the operating system is restarted._
