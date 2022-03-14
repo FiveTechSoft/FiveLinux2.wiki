@@ -15,7 +15,7 @@
     * ~$ source .bashrc
     * ~$ sudo mkdir /usr/local/share/doc
     * ~$ sudo mkdir /usr/local/share/doc/harbour
-    * Download this compressed zip file and **save it to the root of the user account** ( ~$ ).
+    * Download [this compressed zip file](https://drive.google.com/file/d/1EFRRAuVGpWjcTKFoAVq6au7lbuJmYmwm/view?usp=sharing) and **save it to the root of the user account** ( ~$ ).
       * Unzip **it to the root** of the user account ( ~$ ).
       * Enter the new folder ' InstallHarbourWithDebFile 'and open a terminal; then type the same as in the following image:
         * ![image](https://user-images.githubusercontent.com/91391996/158236653-696e5897-d73b-46c1-96dc-d4597be9d3c2.png)
