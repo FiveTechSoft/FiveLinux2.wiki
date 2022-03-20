@@ -1,5 +1,3 @@
-*  **Download [this script](https://github.com/FiveTechSoft/fivelinux/blob/c17f853d092b1fb597ae8b843c5c1fa75187680b/packages/InstallationOfHarbourUsingBatchArchiving.sh) and run it first.**
-
 *  **Environment variables**:
     *  ~$ _sudo apt install gedit -y_
     *  ~$ _gedit .bashrc_
