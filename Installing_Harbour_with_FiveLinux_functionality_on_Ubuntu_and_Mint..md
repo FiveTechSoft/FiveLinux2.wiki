@@ -1,3 +1,5 @@
+*  **Download this script and run it first.**
+
 *  **Environment variables**:
     *  ~$ _sudo apt install gedit -y_
     *  ~$ _gedit .bashrc_
