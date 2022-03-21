@@ -17,7 +17,7 @@
     * ~$ sudo mkdir /usr/local/share/doc/harbour
     * Download [this compressed zip file](https://drive.google.com/file/d/1EFRRAuVGpWjcTKFoAVq6au7lbuJmYmwm/view?usp=sharing) and **save it to the root of the user account** ( ~$ ).
       * Unzip **it to the root** of the user account ( ~$ ).
-      * Enter the new folder ' InstallHarbourWithDebFile 'and open a terminal; then type the same as in the following images:
+      * Enter the new folder 'InstallHarbourWithDebFile' and open a terminal; then type the same as in the following images (do not run the second batch file until the first batch file has finished):
         * ![image](https://user-images.githubusercontent.com/91391996/159351468-34644cdb-8266-4f2c-954f-4a2aca465b63.png)
         * ![image](https://user-images.githubusercontent.com/91391996/159351582-1e1b6b23-cec5-4700-904c-739d89b20eb7.png)
 
