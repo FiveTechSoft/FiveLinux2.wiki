@@ -18,7 +18,8 @@
     * Download [this compressed zip file](https://drive.google.com/file/d/1EFRRAuVGpWjcTKFoAVq6au7lbuJmYmwm/view?usp=sharing) and **save it to the root of the user account** ( ~$ ).
       * Unzip **it to the root** of the user account ( ~$ ).
       * Enter the new folder ' InstallHarbourWithDebFile 'and open a terminal; then type the same as in the following image:
-        * ![image](https://user-images.githubusercontent.com/91391996/158236653-696e5897-d73b-46c1-96dc-d4597be9d3c2.png)
+        * ![image](https://user-images.githubusercontent.com/91391996/159318841-4530520f-c92e-4f34-89a0-07dba0f092a5.png)
+
       * The installation process will begin. Wait until it finishes with the following image:
         * ![image](https://user-images.githubusercontent.com/91391996/158238399-b0171e68-6bb3-46e9-b626-b6ece14169be.png)
 
