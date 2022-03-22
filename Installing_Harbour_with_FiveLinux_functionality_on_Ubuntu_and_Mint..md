@@ -2,7 +2,7 @@
     *  ~$ _sudo apt install gedit -y_
     *  ~$ _gedit .bashrc_
       * **Add the following lines to the end of the file**:
-        * _export HB_PATH=/usr/src/harbour_
+        * _export HB_PATH=/home/afs3/harbour_ # replace afs3 with your user name.
         * _export HB_ARCHITECTURE=linux_
         * _export HB_COMPILER=gcc_
         * _export HB_GT_LIB=gtcrs_
