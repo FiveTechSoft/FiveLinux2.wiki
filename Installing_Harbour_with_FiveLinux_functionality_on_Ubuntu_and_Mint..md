@@ -8,7 +8,6 @@
         * _export HB_GT_LIB=gtcrs_
         * _export HB_MULTI_GT=yes_
         * _export HB_PREF=hb_
-        * _export HB_BUILD_CONTRIBS_
         * _export HB_BIN_INSTALL=$HB_PATH/bin_
         * _export HB_LIB_INSTALL=$HB_PATH/lib_
         * _export HB_INC_INSTALL=$HB_PATH/include_
