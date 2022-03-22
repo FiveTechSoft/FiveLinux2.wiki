@@ -15,8 +15,7 @@
     * ~$ source .bashrc
     * ~$ sudo mkdir /usr/local/share/doc
     * ~$ sudo mkdir /usr/local/share/doc/harbour
-    * Download [this compressed zip file](https://github.com/FiveTechSoft/fivelinux/blob/ec4b02daab217be6f6e64746967e300aab0605c4/packages/InstallHarbour.zip) and **save it to the root of the user account** ( ~$ ).
-      * Unzip **it to the root** of the user account ( ~$ ).
+    * Download [this file](https://github.com/FiveTechSoft/fivelinux/blob/099cb71b048097cdcb4ecf418a6eaa4ecad7b59e/packages/runThisFileForInstallation.sh) and **save it to the root of the user account** ( ~$ ).
       * Type the same as in the following image:
         * ![image](https://user-images.githubusercontent.com/91391996/159515547-8e0a4923-ace4-4113-b248-0c3e776831a2.png)
       * The installation process will begin. Wait until it finishes with the following image:
