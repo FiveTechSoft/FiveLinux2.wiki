@@ -1,15 +1,16 @@
 This is an example (you can create your own) of working with Harbour and FiveLinux. Initially, the starting point is a structure configured as follows, programmed procedurally:
 
-Databases -----------> 
-![image](https://user-images.githubusercontent.com/91391996/163672814-88810178-af2f-4c80-9f8f-0f73d64e003e.png)DB
+![image](https://user-images.githubusercontent.com/91391996/163672814-88810178-af2f-4c80-9f8f-0f73d64e003e.png) **HBp** _(Harbour Projects)_
 
-Standard Functions -> 
+![image](https://user-images.githubusercontent.com/91391996/163672814-88810178-af2f-4c80-9f8f-0f73d64e003e.png) **DB** _(Databases)_
+
+Standard Functions-> 
 ![image](https://user-images.githubusercontent.com/91391996/163672837-902075c6-06be-48ba-be22-b959e02676f3.png)SF
 
 Binary files ----------> 
 ![image](https://user-images.githubusercontent.com/91391996/163672866-84e94c94-6d5b-4314-9bf1-d7816340ee01.png)BF
 
-Libraries -------------> 
+Libraries ------------> 
 ![image](https://user-images.githubusercontent.com/91391996/163672870-b3765795-f9fe-49f9-912a-b6201d0b9dfd.png)Lb
 
 Project 1 ------------> 
