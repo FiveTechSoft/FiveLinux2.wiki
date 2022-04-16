@@ -48,7 +48,7 @@ This is an example (you can create your own) of working with Harbour and FiveLin
               MENUITEM "Three" ACTION MsgInfo( "Three" )
           ENDMENU
       RETURN oMenu
-    * Creating code in the batch file **build.sh**:
+    * Creating code in the compilation batch file **build.sh**:
       ```
       # ------------------------------
       # Initialisation of identifiers.
