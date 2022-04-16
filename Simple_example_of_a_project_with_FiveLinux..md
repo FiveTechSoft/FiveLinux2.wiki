@@ -53,7 +53,7 @@ This is an example (you can create your own) of working with Harbour and FiveLin
       # ------------------------------
       # Initialisation of identifiers.
       # ------------------------------
-      dirProyecto="NameProject1"
+      dirProyect="NameProject1"
       proyect="Practices"
       extension=".prg"
       proyectPRG="$proyect$extension"
