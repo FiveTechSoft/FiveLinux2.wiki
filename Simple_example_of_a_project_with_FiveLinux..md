@@ -11,5 +11,46 @@ This is an example (you can create your own) of working with Harbour and FiveLin
   * ![image](https://user-images.githubusercontent.com/91391996/163672870-b3765795-f9fe-49f9-912a-b6201d0b9dfd.png) **Lb** _(Libraries)_
 
   * ![image](https://user-images.githubusercontent.com/91391996/163672877-c9a27e59-2c26-49d5-bfde-0bfa3f606dc9.png) **NameProject1** _(Project 1)_
-  * ![image](https://user-images.githubusercontent.com/91391996/163672877-c9a27e59-2c26-49d5-bfde-0bfa3f606dc9.png) **NameProject2** _(Project 2)_
+    * Contents of the **_Project1.prg_** file:
+      ```
+      #include "FiveLinux.ch"
+
+      PROCEDURE Main()
+          LOCAL oWindow
+
+          LOCAL cTitle := "FiveLinux"
+          LOCAL nWidth := 640, nHeight := 480
+
+          DEFINE WINDOW oWindow;
+              TITLE cTitle;
+              MENU  MenuBuild();
+              SIZE  nWidth, nHeight
+          ACTIVATE WINDOW oWindow;
+    	      NOMAXIMIZED
+      RETURN
+
+
+      FUNCTION MenuBuild()
+          LOCAL oMenu
+          MENU oMenu
+              MENUITEM "One"
+                  MENU
+                      MENUITEM "One->one"
+                          MENU
+                              MENUITEM "One->one->1"
+                              MENUITEM "One->one->2"
+                              SEPARATOR
+                              MENUITEM "One->one->3"
+                          ENDMENU
+                      MENUITEM "One->two"
+                  ENDMENU
+              MENUITEM "Two"   ACTION MsgInfo( "Two" )
+              MENUITEM "Three" ACTION MsgInfo( "Three" )
+          ENDMENU
+      RETURN oMenu
+    * Contents of the **_build.sh_** script:
+      ```
+      #
+      # The source is copied from the project directory to the samples directory
+      #
   * ![image](https://user-images.githubusercontent.com/91391996/163672877-c9a27e59-2c26-49d5-bfde-0bfa3f606dc9.png) **...**
