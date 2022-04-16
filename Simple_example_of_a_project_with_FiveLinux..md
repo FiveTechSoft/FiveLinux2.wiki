@@ -57,5 +57,44 @@ This is an example (you can create your own) of working with Harbour and FiveLin
       proyect="Proyect1"
       extension=".prg"
       proyectPRG="$proyect$extension"
+
+      # ------------------------------------------------------------------------
+      # Copy of the source from the project directory, to the samples directory
+      # of FiveLinux.
+      # ------------------------------------------------------------------------
+      cp $proyectPRG ~/fivelinux/samples/$proyectPRG
+      cd ~/fivelinux/samples/
+
+      # -------------------
+      # Source compilation.
+      # -------------------
+      source build.sh $proyect
+
+      # ----------------
+      # Various actions.
+      # ----------------
+      # Deletion of source in samples directory.
+          rm ~/fivelinux/samples/$proyectPRG 
+      # Transfer of the focus to the object's directory.
+          cd ~/HBp/BF/
+      # The previous copy of the object is deleted.
+          rm "copy_"$proyect
+      # Transfer of the object in samples directory, to the object's dir.
+          mv ~/fivelinux/samples/$proyect ~/HBp/BF/$proyect
+      # A copy of the object is made.
+          cp $proyect "copy_"$proyect
+
+      # -----------------------------------------------------------------
+      # The new object is executed and we remain in the source directory.
+      # -----------------------------------------------------------------
+      ./$proyect
+      cd ~/HBp/$dirProyect/
+    * Once both files have been created, from the 'NameProject1' directory and from the terminal, type: 
+![image](https://user-images.githubusercontent.com/91391996/163686254-e509af20-4443-4445-8190-3d9d9cc052ef.png)
+      
+      ![image](https://user-images.githubusercontent.com/91391996/163686496-5f22c218-b38a-4862-b51f-cf1a989ac899.png)
+
+
+      
   * ![image](https://user-images.githubusercontent.com/91391996/163672877-c9a27e59-2c26-49d5-bfde-0bfa3f606dc9.png) **NameProject2** _(Project 2)_
   * ![image](https://user-images.githubusercontent.com/91391996/163672877-c9a27e59-2c26-49d5-bfde-0bfa3f606dc9.png) **...**
