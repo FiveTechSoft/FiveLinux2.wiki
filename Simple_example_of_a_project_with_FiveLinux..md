@@ -51,6 +51,6 @@ This is an example (you can create your own) of working with Harbour and FiveLin
     * Contents of the **_build.sh_** script:
       ```
       #
-      # The source is copied from the project directory to the samples directory
+      # The source code is copied from the project directory to the FiveLinux examples folder.
       #
   * ![image](https://user-images.githubusercontent.com/91391996/163672877-c9a27e59-2c26-49d5-bfde-0bfa3f606dc9.png) **...**
