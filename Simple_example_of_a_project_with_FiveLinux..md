@@ -11,7 +11,7 @@ This is an example (you can create your own) of working with Harbour and FiveLin
   * ![image](https://user-images.githubusercontent.com/91391996/163672870-b3765795-f9fe-49f9-912a-b6201d0b9dfd.png) **Lb** _(Libraries)_
 
   * ![image](https://user-images.githubusercontent.com/91391996/163672877-c9a27e59-2c26-49d5-bfde-0bfa3f606dc9.png) **NameProject1** _(Project 1)_
-    * Contents of the **_Project1.prg_** file:
+    * Creating code in the **_Project1.prg_** source file:
       ```
       #include "FiveLinux.ch"
 
@@ -48,7 +48,7 @@ This is an example (you can create your own) of working with Harbour and FiveLin
               MENUITEM "Three" ACTION MsgInfo( "Three" )
           ENDMENU
       RETURN oMenu
-    * Contents of the **_build.sh_** script:
+    * Creating code in the batch file **build.sh**:
       ```
       # ------------------------------
       # Initialisation of identifiers.
