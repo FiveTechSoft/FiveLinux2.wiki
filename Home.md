@@ -8,9 +8,9 @@
     * [_Introduction._](FiveLinux.)
     * **Installation**:
       * [_On Linux Ubuntu 20.04 and Linux Mint 20.02._](Installing_FiveLinux_On_Ubuntu_and_Mint.)
+    * **Documentation**:
       * [_Simple example of a project with FiveLinux._](Simple_example_of_a_project_with_FiveLinux.)
       * [_Example of a project with more than one '.prg' file with FiveLinux._](Example_of_a_project_with_more_than_one_'.prg'_file_with_FiveLinux.)
-    * **Documentation**:
       * [_Guidelines for Harbour users._](Guidelines_for_Harbour_users.)
       * [_FiveLinux architecture._](FiveLinux_architecture.)
       * [_TO BE CONTINUED..._](TO_BE_CONTINUED...)  
