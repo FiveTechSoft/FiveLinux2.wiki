@@ -33,24 +33,24 @@ Continuing the project structure of the previous example with a single '.prg' fi
       ```
       #include "FiveLinux.ch"
 
-      FUNCTION ConstruccionDelMenu()
+      FUNCTION MenuConstruction()
 
           LOCAL oMenu
 
           MENU oMenu
-              MENUITEM "Uno"
+              MENUITEM "One"
                   MENU
-                      MENUITEM "Uno->uno"
+                      MENUITEM "One->one"
                           MENU
-                              MENUITEM "Uno->uno->1"
-                              MENUITEM "Uno->uno->2"
+                              MENUITEM "One->one->1"
+                              MENUITEM "One->one->2"
                               SEPARATOR
-                              MENUITEM "Uno->uno->3"
+                              MENUITEM "One->one->3"
                           ENDMENU
-                      MENUITEM "Uno->dos"
+                      MENUITEM "One->two"
                   ENDMENU
-                      MENUITEM "Dos"  ACTION MsgInfo( "Dos" )
-                      MENUITEM "Tres" ACTION MsgInfo( "Tres" )
+                      MENUITEM "Two"   ACTION MsgInfo( "Two" )
+                      MENUITEM "Three" ACTION MsgInfo( "Three" )
           ENDMENU
 
       RETURN oMenu
