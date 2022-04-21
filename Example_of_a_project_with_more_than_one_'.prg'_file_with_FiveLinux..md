@@ -13,7 +13,7 @@ Continuing the project structure of the previous example with a single '.prg' fi
   * ![image](https://user-images.githubusercontent.com/91391996/163672877-c9a27e59-2c26-49d5-bfde-0bfa3f606dc9.png) **NameProject1** _(Project 1)_
 
   * ![image](https://user-images.githubusercontent.com/91391996/163672877-c9a27e59-2c26-49d5-bfde-0bfa3f606dc9.png) **NameProject2** _(Project 2)_
-    * Creating code in the **_Project2Prg1.prg_** source file:
+    * Creating code in the _Project2_1.prg_ source file:
       ```
       #include "FiveLinux.ch"
 
@@ -29,7 +29,7 @@ Continuing the project structure of the previous example with a single '.prg' fi
             SIZE  nWidth, nHeight
           ACTIVATE WINDOW oWindow;
       RETURN
-    * Creating code in the **_Project2Prg2.prg_** source file:
+    * Creating code in the _Project2_2.prg_ source file:
       ```
       #include "FiveLinux.ch"
 
@@ -54,4 +54,132 @@ Continuing the project structure of the previous example with a single '.prg' fi
           ENDMENU
 
       RETURN oMenu
-    * (Not completed. To be continued...)
+    * By creating code in batch file '_buildProject2.sh_' and then, it **MUST BE SAVED** in '_~/HBp/NameProject2_':
+      ```
+      #!/bin/bash
+      ###################################################################################
+      # ---------------------------------------------------------------------------------
+      # Note:
+      # -----
+      #   Add as many files[x]='ProgramName' as there are in the project, where x, are
+      #   the elements of the array files, and ProgramName, the name of the prg file, 
+      #   but without extension.
+      # ---------------------------------------------------------------------------------
+      files[0]='Project2_1' # without extension.
+      files[1]='Project2_2' # without extension.
+
+      extension='.prg'
+      pathSamplesFiveLinux=~/fivelinux/samples
+      pathBinaryProyect=~/HBp/BF
+      pathSourceProyect=~/HBp/NameProject2
+      workFile=prgFiles.txt
+      ###################################################################################
+      cont=0
+      for i in "${files[@]}"
+          do
+              prgFile="$i$extension"
+              cp $prgFile $pathSamplesFiveLinux/$prgFile
+              echo $i >> $pathSamplesFiveLinux/$workFile
+              let "cont++"
+          done
+      ###################################################################################
+      cd $pathSamplesFiveLinux
+      source buildProject2FLH.sh
+      ###################################################################################
+      cd $pathBinaryProyect
+      ./"${files[0]}"
+      cd $pathSourceProyect
+    * Creating code in batch file '_buildProject2FLH.sh_' and then, it **MUST BE SAVED** to '_~/fivelinux/samples_'.
+      ```
+      #!/bin/bash
+      ###################################################################################
+      clear
+
+      pathBinaryProyect=~/HBp/BF
+      pathSamplesFiveLinux=~/fivelinux/samples
+      workFile=prgFiles.txt
+      cont=0
+
+      while IFS= read -r line
+          do
+              files[cont]="$line"
+              let "cont++"
+              done < $workFile
+              rm $workFile
+      ###################################################################################
+      echo 
+      echo Compiling files .prg...
+      echo
+
+      for i in "${files[@]}"
+         do
+             ./../../harbour/bin/linux/gcc/harbour $i -n -I./../include \
+             -I./../../harbour/include
+         done
+      ###################################################################################
+      echo 
+      echo Compiling C modules...
+      for i in "${files[@]}"
+          do
+              gcc $i.c -c -I./../include \
+                -I./../../harbour/include `pkg-config --cflags gtk+-2.0`
+      done
+      ###################################################################################
+      echo 
+      echo Linking...
+      # ---------------------------------------------------------------------------------
+      # Note:
+      # -----
+      #   Add as many ("${files[x]}".o -o"${files[0]}") as there are program files (.prg)
+      #   exist in the project, where x, are the elements of the array files.
+      # --------------------------------------------------------------------------------- 
+      gcc "${files[0]}".o -o"${files[0]}"                                               \
+          "${files[1]}".o -o"${files[0]}"                                               \
+          -L./../lib                                                                    \
+          -L./../../harbour/lib/linux/gcc `pkg-config --libs libgnomeprintui-2.2`       \
+          -Wl,--start-group                                                             \
+            -lfive                                                                      \
+            -lfivec                                                                     \
+            -lhbcommon                                                                  \
+            -lhbvm                                                                      \
+            -lhbrtl                                                                     \
+            -lhbrdd                                                                     \
+            -lhbmacro                                                                   \
+            -lhblang                                                                    \
+            -lhbcpage                                                                   \
+            -lhbpp                                                                      \
+            -lhbcplr                                                                    \
+            -lrddntx                                                                    \
+            -lrddcdx                                                                    \
+            -lrddfpt                                                                    \
+            -lhbsix                                                                     \
+            -lhbusrrdd                                                                  \
+            -lhbct                                                                      \
+            -lgttrm                                                                     \
+            -lhbdebug                                                                   \
+            -lm                                                                         \
+            -lncurses                                                                   \
+            -lgpm `pkg-config --libs gtk+-2.0` `pkg-config --libs libglade-2.0`         \
+         -Wl,--end-group
+      ###################################################################################
+      flag=1
+      for i in "${files[@]}"
+          do
+              if [ $flag -eq 1 ]
+               then
+                   mv $pathSamplesFiveLinux/$i $pathBinaryProyect/$i
+              fi
+              flag=2 
+              rm $i.c
+              rm $i.o
+              rm $i.prg
+          done
+      ###################################################################################
+      echo 
+      echo Done!
+    * From '_~/HBp/NameProject2_' type according to the following image:
+      * ![image](https://user-images.githubusercontent.com/91391996/164550403-e24b90f2-7f87-420a-81b7-c5f9b045c007.png)
+
+      ![image](https://user-images.githubusercontent.com/91391996/164551527-aa1216df-810c-4b86-8d2a-46cdc81b43e6.png)
+
+
