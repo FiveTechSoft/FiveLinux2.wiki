@@ -25,7 +25,7 @@ Continuing the project structure of the previous example with a single '.prg' fi
 
           DEFINE WINDOW oWindow;
             TITLE cTitle;
-            MENU  MenuConstruction();
+            MENU  MenuBuild();
             SIZE  nWidth, nHeight
           ACTIVATE WINDOW oWindow;
 
@@ -34,7 +34,7 @@ Continuing the project structure of the previous example with a single '.prg' fi
       ```
       #include "FiveLinux.ch"
 
-      FUNCTION MenuConstruction()
+      FUNCTION MenuBuild()
 
           LOCAL oMenu
 
