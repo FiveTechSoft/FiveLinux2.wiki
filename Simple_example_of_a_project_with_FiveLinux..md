@@ -26,7 +26,6 @@ This is an example (you can create your own) of working with Harbour and FiveLin
               MENU  MenuBuild();
               SIZE  nWidth, nHeight
           ACTIVATE WINDOW oWindow;
-    	      NOMAXIMIZED
       RETURN
 
 
@@ -90,7 +89,7 @@ This is an example (you can create your own) of working with Harbour and FiveLin
       ./$proyect
       cd ~/HBp/$dirProyect/
     * Once both files have been created, from the 'NameProject1' directory and from the terminal, type: 
-![image](https://user-images.githubusercontent.com/91391996/163686254-e509af20-4443-4445-8190-3d9d9cc052ef.png)
+      * ![image](https://user-images.githubusercontent.com/91391996/163686254-e509af20-4443-4445-8190-3d9d9cc052ef.png)
       
       ![image](https://user-images.githubusercontent.com/91391996/163686496-5f22c218-b38a-4862-b51f-cf1a989ac899.png)
 
