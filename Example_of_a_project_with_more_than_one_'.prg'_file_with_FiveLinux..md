@@ -28,6 +28,7 @@ Continuing the project structure of the previous example with a single '.prg' fi
             MENU  MenuConstruction();
             SIZE  nWidth, nHeight
           ACTIVATE WINDOW oWindow;
+
       RETURN
     * Creating code in the _Project2_2.prg_ source file:
       ```
