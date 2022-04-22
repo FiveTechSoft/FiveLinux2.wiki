@@ -180,7 +180,8 @@ Continuing the project structure of the previous example with a single '.prg' fi
       echo Done!
     * From '_~/HBp/NameProject2_' type according to the following image:
       * ![image](https://user-images.githubusercontent.com/91391996/164550403-e24b90f2-7f87-420a-81b7-c5f9b045c007.png)
+     
+        ![image](https://user-images.githubusercontent.com/91391996/164690839-8b36d03f-3f2f-40b9-913e-bd781cfa7246.png)
 
-      ![image](https://user-images.githubusercontent.com/91391996/164551527-aa1216df-810c-4b86-8d2a-46cdc81b43e6.png)
 
 
