@@ -50,8 +50,8 @@ Continuing the project structure of the previous example with a single '.prg' fi
                           ENDMENU
                       MENUITEM "One->two"
                   ENDMENU
-                      MENUITEM "Two"   ACTION MsgInfo( "Two" )
-                      MENUITEM "Three" ACTION MsgInfo( "Three" )
+                  MENUITEM "Two"   ACTION MsgInfo( "Two" )
+                  MENUITEM "Three" ACTION MsgInfo( "Three" )
           ENDMENU
 
       RETURN oMenu
