@@ -105,9 +105,8 @@ Continuing the project structure of the previous example with a single '.prg' fi
           do
               files[cont]="$line"
               let "cont++"
-              done < $workFile
-              rm $workFile
-          done
+          done < $workFile
+      rm $workFile
       ###################################################################################
       echo 
       echo Compiling files .prg...
