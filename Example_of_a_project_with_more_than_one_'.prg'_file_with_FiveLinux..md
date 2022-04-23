@@ -124,7 +124,7 @@ Continuing the project structure of the previous example with a single '.prg' fi
           do
               gcc $i.c -c -I./../include \
                 -I./../../harbour/include `pkg-config --cflags gtk+-2.0`
-      done
+          done
       ###################################################################################
       echo 
       echo Linking...
