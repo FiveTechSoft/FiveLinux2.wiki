@@ -1,3 +1,3 @@
-* [1. Window management.](Window_management.) 
+* [Window management.](Window_management.) 
 
 To be continued...
