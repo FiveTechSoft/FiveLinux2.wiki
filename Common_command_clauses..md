@@ -1,8 +1,7 @@
-
-![image](https://user-images.githubusercontent.com/91391996/164946476-291417f0-5a28-4372-bef1-6b92afff6396.png)
-![image](https://user-images.githubusercontent.com/91391996/164946436-45af71f6-de3d-467b-925b-7bcbfc2f36d4.png)
-
-
-
-
+``@ <nRow>, <nCol>``
+* Specifies the coordinates at which the control is to be placed. If the PIXEL clause is used, they are considered in pixels, otherwise they simulate a row and column dimensions of the console screen. You can also use decimal numbers for these values.
+***
+`CENTERED / CENTER`
+* Centres the object on the screen.
+***
 To be continued... 
