@@ -1,4 +1,3 @@
-<a name="uno"></a>
 #### DEFINE WINDOW: 
 * Creates a window of a certain size (width by height in pixels), with title and options menu. This window will be created, but not activated. The created object has been placed in the variable _oWnd_.
 
