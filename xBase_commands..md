@@ -1,4 +1,4 @@
 * **Window management.**
-  * [_Define window / Activate window._](https://github.com/FiveTechSoft/fivelinux/wiki/Define_Activate_Window.#linkuno) 
+  * [_Define window / Activate window._](https://github.com/FiveTechSoft/fivelinux/wiki/Window_management.#linkuno) 
 
 To be continued...
