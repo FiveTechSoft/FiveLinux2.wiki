@@ -7,9 +7,47 @@
 * Activates the _oWnd_ object. It not only activates the window but also tells it to be maximised or not, depending on whether the **MAXIMIZED** option is declared. Between definition and activation, the object can be modified so that, at the time of activation, it starts with the changed values.
 
     ![image](https://user-images.githubusercontent.com/91391996/164947795-e5d19b11-7fa9-4f2b-9d22-80fcff5c1067.png)
+    ```
+    #include "FiveLinux.ch"
+
+    PROCEDURE Main()
+	
+        LOCAL oWnd
+        LOCAL cTitle := "FiveLinux"
+        LOCAL nWidth  := 640, nHeight := 480
+
+        DEFINE WINDOW oWnd;
+          TITLE cTitle;
+          MENU  BuildMenu();
+          SIZE  nWidth,  nHeight
+        ACTIVATE WINDOW oWnd CENTERED
+
+    RETURN
 
 
+    FUNCTION BuildMenu()
 
+        LOCAL oMenu
+
+        MENU oMenu
+            MENUITEM "One"
+                MENU
+                    MENUITEM "One->one"
+                        MENU
+                            MENUITEM "One->one->1"
+                            MENUITEM "One->one->2"
+                            SEPARATOR
+                            MENUITEM "One->one->3"
+                        ENDMENU
+                    MENUITEM "One->two"
+                ENDMENU
+            MENUITEM "Two"   ACTION MsgInfo( "Two" )
+            MENUITEM "Three" ACTION MsgInfo( "Three" )
+        ENDMENU
+
+    RETURN oMenu
 To be continued. Return to [xBase commands](https://github.com/FiveTechSoft/fivelinux/wiki/xBase_commands.#xBase) page.
+***
+
 
 
