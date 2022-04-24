@@ -10,6 +10,6 @@
 
 
 
-[To be continued...](https://github.com/FiveTechSoft/fivelinux/wiki/xBase_commands.#xBase)
+To be continued. Return to [xBase commands](https://github.com/FiveTechSoft/fivelinux/wiki/xBase_commands.#xBase) page.
 
 
