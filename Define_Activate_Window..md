@@ -1,4 +1,4 @@
-#### DEFINE WINDOW: 
+#uno#### DEFINE WINDOW: 
 * Creates a window of a certain size (width by height in pixels), with title and options menu. This window will be created, but not activated. The created object has been placed in the variable _oWnd_.
 
      ![image](https://user-images.githubusercontent.com/91391996/164947684-1c83a445-aaf1-4d2e-8804-3e6aae7ff5bb.png)
