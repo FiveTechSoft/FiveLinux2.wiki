@@ -1,4 +1,4 @@
 * **Window management.**
-  * [_Define window / Activate window._](Define_Activate_Window.) 
+  * [_Define window / Activate window._](Define_Activate_Window..md#uno) 
 
 To be continued...
