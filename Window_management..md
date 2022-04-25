@@ -1,4 +1,5 @@
 ###### (Return to [xBase commands](https://github.com/FiveTechSoft/fivelinux/wiki/xBase_commands.#xBase) page.)
+***
 #### <a name="linkuno"></a>DEFINE WINDOW: 
 * Creates a window of a certain size (width by height in pixels), with title and options menu. This window will be created, but not activated. The created object has been placed in the variable _oWnd_.
 
@@ -48,6 +49,7 @@
 
     RETURN oMenu
 ![image](https://user-images.githubusercontent.com/91391996/164975475-77d1c99c-2f37-4c52-8102-433e242af425.png)
+***
 ###### (Return to [xBase commands](https://github.com/FiveTechSoft/fivelinux/wiki/xBase_commands.#xBase) page.)
 ***
 
