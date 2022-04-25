@@ -1,3 +1,5 @@
+###### (Return to [xBase commands](https://github.com/FiveTechSoft/fivelinux/wiki/xBase_commands.#xBase) page.)
+***
 ``@ <nRow>, <nCol>``
 * Specifies the coordinates at which the control is to be placed. If the PIXEL clause is used, they are considered in pixels, otherwise they simulate a row and column dimensions of the console screen. You can also use decimal numbers for these values.
 ***
@@ -37,4 +39,5 @@
 ``WHEN <uAction>``
 * Specifies an expression to evaluate to decide whether the control is active or not. This clause is evaluated each time a control loses focus, before all controls are displayed.
 ***
+###### (Return to [xBase commands](https://github.com/FiveTechSoft/fivelinux/wiki/xBase_commands.#xBase) page.)
 To be continued... 
