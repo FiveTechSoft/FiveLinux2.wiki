@@ -1,5 +1,7 @@
 * [**Common command clauses.**](Common_command_clauses.)
 * **<a name="xBase"></a>Window management.**
-  * [_Define window / Activate window._](https://github.com/FiveTechSoft/fivelinux/wiki/Window_management.#linkuno) 
+  * [_Define window / Activate window._](https://github.com/FiveTechSoft/fivelinux/wiki/Window_management.#linkdos)
+* **Dialog box management.**
+  * [_Define dialog._](https://github.com/FiveTechSoft/fivelinux/wiki/Window_management.#linkdos) 
 
 To be continued...
