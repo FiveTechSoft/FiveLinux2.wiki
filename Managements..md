@@ -1,3 +1,4 @@
+## Window_management.
 ###### (Return to [xBase commands](https://github.com/FiveTechSoft/fivelinux/wiki/xBase_commands.#xBase) page.)
 ***
 #### <a name="linkuno"></a>DEFINE WINDOW: 
@@ -52,7 +53,8 @@
 ***
 ###### (Return to [xBase commands](https://github.com/FiveTechSoft/fivelinux/wiki/xBase_commands.#xBase) page.)
 ***
-#### <a name="linkdos"></a>DEFINE DIALOG: 
+## <a name="linkdos"></a>Dialog box management.
+#### DEFINE DIALOG: 
 * This window serves as a container for other elements; the minimise and maximise buttons are not present.
   
      ![image](https://user-images.githubusercontent.com/91391996/165064547-7f1bb684-7969-4ddb-9c48-d7ccb60c91f2.png)
