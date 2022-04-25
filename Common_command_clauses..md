@@ -10,6 +10,9 @@
 ``MAXIMIZED``
 * Show the window in it largest possible size ie it will cover the entire screen.
 ***
+``NOWAIT, NOMODAL``
+* The focus does not remain on the box. Used to make MDI dialogues.
+***
 ``OF | WINDOW | DIALOG <oWnd>``
 * Specifies the container object of the control.
 ***
