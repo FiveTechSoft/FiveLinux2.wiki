@@ -57,6 +57,28 @@
   
      ![image](https://user-images.githubusercontent.com/91391996/165064547-7f1bb684-7969-4ddb-9c48-d7ccb60c91f2.png)
 
+#### ACTIVATE DIALOG: 
+* Activates the _oDlg_ object.
 
+     ![image](https://user-images.githubusercontent.com/91391996/165082877-bfd117eb-c0d0-44f4-9e97-39c64f923823.png)
+     ```
+     #include "FiveLinux.ch"
 
+     PROCEDURE Main()
+		
+        LOCAL oDlg
+        LOCAL cTitle := "FiveLinux"
+        LOCAL nWidth := 1024, nHeight := 768
 
+        DEFINE DIALOG oDlg;
+          TITLE cTitle;
+          SIZE  nWidth, nHeight
+
+        ACTIVATE DIALOG oDlg;
+          CENTER;
+
+     RETURN   
+![image](https://user-images.githubusercontent.com/91391996/165085046-10f8be37-b6e2-4a1e-b96d-d1e5c60116f4.png)
+***
+###### (Return to [xBase commands](https://github.com/FiveTechSoft/fivelinux/wiki/xBase_commands.#xBase) page.)
+***
