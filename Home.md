@@ -13,7 +13,6 @@
       * [_FiveLinux architecture._](FiveLinux_architecture.)
       * [_Simple example of a project with FiveLinux._](Simple_example_of_a_project_with_FiveLinux.)
       * [_Example of a project with more than one '.prg' file with FiveLinux._](Example_of_a_project_with_more_than_one_'.prg'_file_with_FiveLinux.)
-      * [_Common command clauses._](Common_command_clauses.)
       * [_xBase commands_](xBase_commands.)  
   * **Some code editors also for the Harbour language:**
     * [_Visual Studio Code._](https://code.visualstudio.com/)
