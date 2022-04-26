@@ -5,6 +5,7 @@
     * **Installation**:
       * [_On Linux Ubuntu 20.04 and Linux Mint 20.02._](Installing_Harbour_with_FiveLinux_functionality_on_Ubuntu_and_Mint.)
   * **FiveLinux GUI for Harbour:**
+    * [_Video illustrating the installation process of FLH on Linux Mint._](https://drive.google.com/file/d/1pJSk7gE7Rsb9yCocs-maEtDyRyjh7jEN/view?usp=sharing)
     * [_Introduction._](FiveLinux.)
     * **Installation**:
       * [_On Linux Ubuntu 20.04 and Linux Mint 20.02._](Installing_FiveLinux_On_Ubuntu_and_Mint.)
