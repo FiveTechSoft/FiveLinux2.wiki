@@ -90,4 +90,6 @@
 
     ![image](https://user-images.githubusercontent.com/91391996/168389662-90be8ed1-4a51-400e-b49b-aab7672c41ab.png)
 
+#### DEFINE BUTTON: 
+* Define the buttons in the button bar.
 
