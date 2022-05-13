@@ -9,6 +9,9 @@
 ``CENTERED / CENTER``
 * Centres the object on the screen.
 ***
+``IMAGE <cButtonText>`` 
+* Button text in a button bar, or also in a separate button definition.
+***
 ``MAXIMIZED``
 * Show the window in it largest possible size ie it will cover the entire screen.
 ***
