@@ -84,3 +84,10 @@
 ***
 ###### (Return to [xBase commands](https://github.com/FiveTechSoft/fivelinux/wiki/xBase_commands.#xBase) page.)
 ***
+## <a name="linktres"></a>Control management.
+#### DEFINE BUTTONBAR: 
+* Defines a button bar in a window. The constructed element will be the container for the buttons and can be placed on any of the four sides of the window or even form a floating box with the buttons inside. A button bar must have at least one button for it to be practical, but it can be designed without any, as the bar only serves as a container. All ACTION functions, etc. must be on each specific button. As a clause proper to a button within a button bar, there is GROUP, which indicates that it must be separated a little from the preceding button.
+
+    ![image](https://user-images.githubusercontent.com/91391996/168389662-90be8ed1-4a51-400e-b49b-aab7672c41ab.png)
+
+
