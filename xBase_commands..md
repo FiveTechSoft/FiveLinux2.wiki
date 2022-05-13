@@ -4,6 +4,6 @@
 * **Dialog box management.**
   * [_Define dialog / Activate dialog._](https://github.com/FiveTechSoft/fivelinux/wiki/Guidelines_FiveLinux_users.#linkdos) 
 * **Control management.**
-  * [_Define ButtonBar._](https://github.com/FiveTechSoft/fivelinux/wiki/Guidelines_FiveLinux_users.#linktres)
+  * [_Define ButtonBar / Define Button._](https://github.com/FiveTechSoft/fivelinux/wiki/Guidelines_FiveLinux_users.#linktres)
 
 To be continued...
