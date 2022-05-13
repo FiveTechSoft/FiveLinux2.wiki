@@ -105,7 +105,8 @@
 
      FUNCTION ButtonBar()
          LOCAL oDlg, oBar
-         LOCAL cTitle   := "Button bar",;
+         LOCAL; 
+           cTitle   := "Button bar",;
            cAdd     := "Add record",;
            cDelete  := "Delete record",;
            cModify  := "Modifyrecord",;
@@ -117,7 +118,7 @@
            cInfo2   := "Record has been deleted",;
            cInfo3   := "The register has been modified"
 
-        DEFINE DIALOG oDlg TITLE cTitle
+        DEFINE DIALOG oDlg TITLE cTitle SIZE 640, 480
           DEFINE BUTTONBAR oBar OF oDlg
             DEFINE BUTTON;
               LABEL cAdd;
