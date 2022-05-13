@@ -93,3 +93,55 @@
 #### DEFINE BUTTON: 
 * Define the buttons in the button bar.
 
+    ![image](https://user-images.githubusercontent.com/91391996/168395887-a94a2e94-6cff-4101-b0c8-a82ce60c4cc2.png)
+
+    **Example 1:**
+    _The button bar at the bottom of the window without menu, with literals in the description of each button._
+    ```
+     #include "FiveLinux.ch"
+
+     PROCEDURE Main()
+         ButtonBar()
+
+     FUNCTION ButtonBar()
+         LOCAL oDlg, oBar
+         LOCAL cTitle   := "Button bar",;
+           cAdd     := "Add record",;
+           cDelete  := "Delete record",;
+           cModify  := "Modifyrecord",;
+           cButton1 := "Add",;
+           cButton2 := "Delete",;
+           cButton3 := "Modify",;
+           cButton4 := "Exit",;
+           cInfo1   := "Registration has been completed",;
+           cInfo2   := "Record has been deleted",;
+           cInfo3   := "The register has been modified"
+
+        DEFINE DIALOG oDlg TITLE cTitle
+          DEFINE BUTTONBAR oBar OF oDlg
+            DEFINE BUTTON;
+              LABEL cAdd;
+              IMAGE cButton1 OF oBar;
+              ACTION MsgInfo( cInfo1 )
+
+            DEFINE BUTTON;
+              LABEL cDelete;
+              IMAGE cButton2 OF oBar;
+              ACTION MsgInfo( cInfo2 )
+
+            DEFINE BUTTON;
+              LABEL cModify;
+              IMAGE cButton3 OF oBar;
+              ACTION MsgInfo( cInfo3 )
+
+            DEFINE BUTTON;
+              IMAGE cButton4 OF oBar;
+              GROUP ACTION oDlg:End()
+        ACTIVATE DIALOG oDlg CENTERED
+    RETURN nil
+    ```
+![image](https://user-images.githubusercontent.com/91391996/168398899-322a03b8-9753-4bef-9dfd-10e10860ed96.png)
+
+
+
+
