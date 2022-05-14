@@ -9,7 +9,7 @@
 #### ACTIVATE WINDOW:
 * Activates the _oWnd_ object. It not only activates the window but also tells it to be maximised or not, depending on whether the **MAXIMIZED** option is declared. Between definition and activation, the object can be modified so that, at the time of activation, it starts with the changed values.
 
-    ![image](https://user-images.githubusercontent.com/91391996/164947795-e5d19b11-7fa9-4f2b-9d22-80fcff5c1067.png)
+    ![image](https://user-images.githubusercontent.com/91391996/168420481-64dbf93b-2608-4e6e-9b1d-86b6b8e7b111.png)
     ```
     #include "FiveLinux.ch"
 
@@ -98,7 +98,7 @@
     **Example 1:**
     _The button bar at the bottom of the window without menu, with literals in the description of each button._
     ```
-     #include "FiveLinux.ch"
+    #include "FiveLinux.ch"
 
      PROCEDURE Main()
          ButtonBar()
@@ -118,31 +118,28 @@
            cInfo2   := "Record has been deleted",;
            cInfo3   := "The register has been modified"
 
-        DEFINE DIALOG oDlg TITLE cTitle SIZE 640, 480
-          DEFINE BUTTONBAR oBar OF oDlg
-            DEFINE BUTTON;
-              LABEL cAdd;
-              IMAGE cButton1 OF oBar;
-              ACTION MsgInfo( cInfo1 )
+         DEFINE DIALOG oDlg TITLE cTitle SIZE 640, 480
+           DEFINE BUTTONBAR oBar OF oDlg
+             DEFINE BUTTON;
+               LABEL cAdd;
+               IMAGE cButton1 OF oBar;
+               ACTION MsgInfo( cInfo1 )
 
-            DEFINE BUTTON;
-              LABEL cDelete;
-              IMAGE cButton2 OF oBar;
-              ACTION MsgInfo( cInfo2 )
+             DEFINE BUTTON;
+               LABEL cDelete;
+               IMAGE cButton2 OF oBar;
+               ACTION MsgInfo( cInfo2 )
 
-            DEFINE BUTTON;
-              LABEL cModify;
-              IMAGE cButton3 OF oBar;
-              ACTION MsgInfo( cInfo3 )
+             DEFINE BUTTON;
+               LABEL cModify;
+               IMAGE cButton3 OF oBar;
+               ACTION MsgInfo( cInfo3 )
 
-            DEFINE BUTTON;
-              IMAGE cButton4 OF oBar;
-              GROUP ACTION oDlg:End()
-        ACTIVATE DIALOG oDlg CENTERED
-    RETURN nil
-    ```
+             DEFINE BUTTON;
+               IMAGE cButton4 OF oBar;
+               GROUP ACTION oDlg:End()
+         ACTIVATE DIALOG oDlg CENTERED
+     RETURN nil
 ![image](https://user-images.githubusercontent.com/91391996/168398899-322a03b8-9753-4bef-9dfd-10e10860ed96.png)
 
-
-
-
+fasfdasdfa
