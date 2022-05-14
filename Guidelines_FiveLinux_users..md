@@ -20,8 +20,8 @@
 
     FUNCTION F_Window()
         LOCAL oWnd
-        LOCAL cTitle  := "WINDOW"
-        LOCAL nWidth  := 640, nHeight := 480
+        LOCAL cTitle := "WINDOW"
+        LOCAL nWidth := 640, nHeight := 480
 
         DEFINE WINDOW oWnd;
           TITLE cTitle;
