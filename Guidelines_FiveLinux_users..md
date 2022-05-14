@@ -4,32 +4,34 @@
 #### DEFINE WINDOW: 
 * Creates a window of a certain size (width by height in pixels), with title and options menu. This window will be created, but not activated. The created object has been placed in the variable _oWnd_.
 
-     ![image](https://user-images.githubusercontent.com/91391996/164947684-1c83a445-aaf1-4d2e-8804-3e6aae7ff5bb.png)
+    ![image](https://user-images.githubusercontent.com/91391996/164947684-1c83a445-aaf1-4d2e-8804-3e6aae7ff5bb.png)
 
 #### ACTIVATE WINDOW:
 * Activates the _oWnd_ object. It not only activates the window but also tells it to be maximised or not, depending on whether the **MAXIMIZED** option is declared. Between definition and activation, the object can be modified so that, at the time of activation, it starts with the changed values.
+    
+    ![image](https://user-images.githubusercontent.com/91391996/168424152-a50bf6d9-d32f-4fee-a158-f05099de4f6b.png)
 
-    ![image](https://user-images.githubusercontent.com/91391996/168420481-64dbf93b-2608-4e6e-9b1d-86b6b8e7b111.png)
     ```
     #include "FiveLinux.ch"
 
     PROCEDURE Main()
-	
+        F_Window()
+
+
+    FUNCTION F_Window()
         LOCAL oWnd
-        LOCAL cTitle := "FiveLinux"
+        LOCAL cTitle  := "WINDOW"
         LOCAL nWidth  := 640, nHeight := 480
 
         DEFINE WINDOW oWnd;
           TITLE cTitle;
-          MENU  BuildMenu();
+          MENU  F_BuildMenu();
           SIZE  nWidth,  nHeight
         ACTIVATE WINDOW oWnd CENTERED
-
     RETURN
 
 
-    FUNCTION BuildMenu()
-
+    FUNCTION F_BuildMenu()
         LOCAL oMenu
 
         MENU oMenu
@@ -47,30 +49,34 @@
             MENUITEM "Two"   ACTION MsgInfo( "Two" )
             MENUITEM "Three" ACTION MsgInfo( "Three" )
         ENDMENU
-
     RETURN oMenu
-    ![image](https://user-images.githubusercontent.com/91391996/164975475-77d1c99c-2f37-4c52-8102-433e242af425.png)
+    ```
+    ![image](https://user-images.githubusercontent.com/91391996/168424989-07d2c952-8cef-40c5-af21-d5aecc70a593.png)
 ***
 ###### (Return to [xBase commands](https://github.com/FiveTechSoft/fivelinux/wiki/xBase_commands.#xBase) page.)
 ***
 ## <a name="linkdos"></a>Dialog box management.
 #### DEFINE DIALOG: 
 * This window serves as a container for other elements; the minimise and maximise buttons are not present.
-  
-     ![image](https://user-images.githubusercontent.com/91391996/165064547-7f1bb684-7969-4ddb-9c48-d7ccb60c91f2.png)
+
+    ![image](https://user-images.githubusercontent.com/91391996/165064547-7f1bb684-7969-4ddb-9c48-d7ccb60c91f2.png)
 
 #### ACTIVATE DIALOG: 
 * Activates the _oDlg_ object.
 
-     ![image](https://user-images.githubusercontent.com/91391996/165082877-bfd117eb-c0d0-44f4-9e97-39c64f923823.png)
-     ```
-     #include "FiveLinux.ch"
+    ![image](https://user-images.githubusercontent.com/91391996/165082877-bfd117eb-c0d0-44f4-9e97-39c64f923823.png)
 
-     PROCEDURE Main()
-		
+    ```
+    #include "FiveLinux.ch"
+
+    PROCEDURE Main()
+        Dialog()
+
+
+    FUNCTION Dialog()
         LOCAL oDlg
-        LOCAL cTitle := "FiveLinux"
-        LOCAL nWidth := 1024, nHeight := 768
+        LOCAL cTitle := "DIALOG"
+        LOCAL nWidth := 640, nHeight := 480
 
         DEFINE DIALOG oDlg;
           TITLE cTitle;
@@ -78,9 +84,8 @@
 
         ACTIVATE DIALOG oDlg;
           CENTER;
-
-     RETURN   
-![image](https://user-images.githubusercontent.com/91391996/165085046-10f8be37-b6e2-4a1e-b96d-d1e5c60116f4.png)
+    RETURN nil
+    ```
 ***
 ###### (Return to [xBase commands](https://github.com/FiveTechSoft/fivelinux/wiki/xBase_commands.#xBase) page.)
 ***
