@@ -145,6 +145,3 @@
                GROUP ACTION oDlg:End()
          ACTIVATE DIALOG oDlg CENTERED
      RETURN nil
-![image](https://user-images.githubusercontent.com/91391996/168398899-322a03b8-9753-4bef-9dfd-10e10860ed96.png)
-
-fasfdasdfa
