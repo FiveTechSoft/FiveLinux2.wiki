@@ -70,10 +70,10 @@
     #include "FiveLinux.ch"
 
     PROCEDURE Main()
-        Dialog()
+        F_Dialog()
 
 
-    FUNCTION Dialog()
+    FUNCTION F_Dialog()
         LOCAL oDlg
         LOCAL cTitle := "DIALOG"
         LOCAL nWidth := 640, nHeight := 480
