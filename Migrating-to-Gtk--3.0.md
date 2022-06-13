@@ -9,3 +9,5 @@ Urls of interest:
 https://zetcode.com/gui/gtk2/firstprograms/
 
 https://zetcode.com/gui/gtk2/gtkwidgets/
+
+https://zetcode.com/gui/gtk2/gtkwidgetsII/
