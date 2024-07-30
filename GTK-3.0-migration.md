@@ -14,4 +14,6 @@ sudo zypper install gtk3-devel pkg-config
 
 pkg-config --modversion gtk+-3.0
 
+git clone https://github.com/harbour/core harbour
+
 https://get.opensuse.org/leap/15.6/#download and virtualbox
