@@ -1,0 +1,1 @@
+wsl --install -d openSUSE-Leap-15.5
