@@ -4,4 +4,4 @@ sudo zypper refresh
 
 sudo zypper update
 
-https://get.opensuse.org/leap/15.6/#download
+https://get.opensuse.org/leap/15.6/#download and virtualbox
