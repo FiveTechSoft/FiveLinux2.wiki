@@ -8,7 +8,7 @@ sudo zypper install pango pango-tools fontconfig
 
 sudo zypper install dejavu-fonts liberation-fonts
 
-sudo zypper install gcc
+sudo zypper install gcc git
 
 sudo zypper install gtk3-devel pkg-config
 
