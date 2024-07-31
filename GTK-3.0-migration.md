@@ -10,6 +10,8 @@ sudo zypper install dejavu-fonts liberation-fonts
 
 sudo zypper install gcc git mc make
 
+sudo zypper remove gtk2
+
 sudo zypper install gtk3-devel pkg-config
 
 pkg-config --modversion gtk+-3.0
