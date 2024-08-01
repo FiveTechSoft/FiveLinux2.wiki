@@ -2,12 +2,12 @@ wsl --install -d openSUSE-Leap-15.5
 
 c:\Users\<username>\.wslgconfig
 
-
-`[system-distro-env]
+```
+[system-distro-env]
 WESTON_RDP_HI_DPI_SCALING=true
 WESTON_RDP_FRACTIONAL_HI_DPI_SCALING=true
-WESTON_RDP_DEBUG_DESKTOP_SCALING_FACTOR=200`
-
+WESTON_RDP_DEBUG_DESKTOP_SCALING_FACTOR=200
+```
 
 sudo zypper refresh
 
