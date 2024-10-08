@@ -29,4 +29,8 @@ sudo zypper install libglade2-devel
 
 git clone https://github.com/harbour/core harbour
 
+To properly move dialogs to a certain position run the app this way:
+
+GDK_BACKEND=x11 ./yourapp
+
 https://get.opensuse.org/leap/15.6/#download and virtualbox
